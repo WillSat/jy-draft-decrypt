@@ -1,0 +1,13 @@
+# 编译产物
+tools/jydec
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# 导出的音频 / 解密产物（勿提交）
+exported_audio/
+*.decoded.tmp.json
